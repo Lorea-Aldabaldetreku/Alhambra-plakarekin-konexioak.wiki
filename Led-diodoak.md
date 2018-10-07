@@ -3,13 +3,13 @@ Led diodoak bi pin ezberdinetara konekta ditzakegu: 3,3 V-eko pinetara edo 5 V-k
 ## 3.3 V-ko pinetara ledak konektatzen
 ### Elementuen zerrenda:
 
-5 mm-ko **led diodoa**
+* 5 mm-ko **led diodoa**
 
-1/4 W-etako eta 100 Ω-ko **erresistentzia**
+* 1/4 W-etako eta 100 Ω-ko **erresistentzia**
 
-Konexiorako **kableak**: Har-har eta har-eme kableak
+* Konexiorako **kableak**: Har-har eta har-eme kableak
 
-**Protoboard-a**
+* **Protoboard-a**
 
 
 ### Zirkuitu elektronikoa:
@@ -21,17 +21,17 @@ Konexiorako **kableak**: Har-har eta har-eme kableak
 
 ### Elementuen zerrenda:
 
-5 mm-ko **led diodoa**
+* 5 mm-ko **led diodoa**
 
-NPN BC547B **transistorea**
+* NPN BC547B **transistorea**
 
 ![c](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/blob/master/Ledak/NPN_BC547B.png)
 
-10 KΩ-ko eta 220 Ω-ko **erresistentziak**
+* 10 KΩ-ko eta 220 Ω-ko **erresistentziak**
 
-Konexiorako **kableak**: Har-har eta har-eme kableak
+* Konexiorako **kableak**: Har-har eta har-eme kableak
 
-**Protoboard-a**
+* **Protoboard-a**
 
 ### Zirkuitu elektronikoa:
 
