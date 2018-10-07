@@ -4,7 +4,7 @@ Zirkuitua muntatzeko beharrezkoak diren elementuak:
 
 * KYX-5461AS displaya
 
-* [2N222](https://raw.githubusercontent.com/Lorea-Aldabaldetreku/Elektronika-digitalaren-oinarrizko-kontzeptuak/master/irudiak/display4digitu/2N222.jpg) NPN 4 transistore
+* [2N222](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/blob/master/4digitudisplay/2N222.png) NPN 4 transistore
 
 * 1000 Ω-eko 4 erresistentzia
 
