@@ -1,6 +1,6 @@
-Led diodoak bi modutan konekta ditzakegu:
+Led diodoak bi pin ezberdinetara konekta ditzakegu: 3,3 V-eko pinetara edo 5 V-ko pinetara.
 
-# 3.3 V-ko pinetara ledak konektatzen
+## 3.3 V-ko pinetara ledak konektatzen
 ### Elementuen zerrenda:
 
 5 mm-ko **led diodoa**
@@ -17,7 +17,7 @@ Konexiorako **kableak**: Har-har eta har-eme kableak
 ### Konexioen eskema:
 ![led konexioa1](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/blob/master/Ledak/LED-3V-protoboard_bb.png)
 
-# 5 V-ko pinetara ledak konektatzen
+##  5 V-ko pinetara ledak konektatzen
 
 ### Elementuen zerrenda:
 
