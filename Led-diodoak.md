@@ -24,7 +24,9 @@ Konexiorako **kableak**: Har-har eta har-eme kableak
 5 mm-ko **led diodoa**
 
 NPN BC547B **transistorea**
+
 ![c](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/blob/master/Ledak/NPN_BC547B.png)
+
 10 KΩ-ko eta 220 Ω-ko **erresistentziak**
 
 Konexiorako **kableak**: Har-har eta har-eme kableak
