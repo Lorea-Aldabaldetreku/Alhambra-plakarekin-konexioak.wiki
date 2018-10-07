@@ -1,6 +1,6 @@
 Alhambra FPGA plakara sarrerak eta irteerak konektatzeko eskema elektrikoak azaltzen dira tutorial honetan. Gure praktika eta proiektuetan hainbat elementu elektroniko erabiliko ditugu. Nola konektatu ditugu FPGAra osagai horiek?
 
-1. Led diodoak 
+1. Led-diodoak 
 
 2. Pultsadoreak
 
