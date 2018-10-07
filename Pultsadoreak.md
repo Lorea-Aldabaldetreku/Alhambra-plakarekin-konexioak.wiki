@@ -5,7 +5,7 @@ Pultsadoreak bi pin ezberdinetara konekta ditzakegu: 3,3 V-eko pinetara edo 5 V-
 
 * **Pultsadorea**
 
-* 10 KΩ-ko **erresistentzia**
+* 10 KΩ-eko **erresistentzia**
 
 * Konexiorako **kableak**: Har-har eta har-eme kableak
 
@@ -25,7 +25,7 @@ Pultsadoreak bi pin ezberdinetara konekta ditzakegu: 3,3 V-eko pinetara edo 5 V-
 
 * **Pultsadorea**
 
-* 1 KΩ-ko**erresistentzia**
+* 1 KΩ-eko**erresistentzia**
 
 * Konexiorako **kableak**: Har-har eta har-eme kableak
 
