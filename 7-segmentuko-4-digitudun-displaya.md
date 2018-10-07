@@ -16,7 +16,7 @@ Zirkuitua muntatzeko beharrezkoak diren elementuak:
 
 4 digitudun displaya:
 
-![Irudia](https://raw.githubusercontent.com/Lorea-Aldabaldetreku/Elektronika-digitalaren-oinarrizko-kontzeptuak/master/irudiak/display4digitu/kyx-5461as-300x194_orig.jpg)
+![Irudia](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/blob/master/4digitudisplay/kyx-5461as-300x194_orig.jpg)
 
 Displayaren pinout-a:
 
@@ -35,6 +35,6 @@ Displayaren pinout-a:
 | 11   | A segmentua     |  GP0   |
 | 12   | 1. digitua     |   D3  |
 
-Displayaren konexioak: [irudia](https://raw.githubusercontent.com/Lorea-Aldabaldetreku/Elektronika-digitalaren-oinarrizko-kontzeptuak/master/irudiak/display4digitu/Display4digAlhambra_bb.png) eta [Fritzing artxiboa deskargatu](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitalaren-oinarrizko-kontzeptuak/blob/master/irudiak/display4digitu/Display4digAlhambra.fzz?raw=true)
+Displayaren konexioak: [irudia](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/blob/master/4digitudisplay/Katodo4digdisplay_bb.png) eta [Fritzing artxiboa deskargatu](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/blob/master/4digitudisplay/Katodo4digdisplay.fzz)
 
 
