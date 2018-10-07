@@ -1,9 +1,9 @@
-Led diodoak bi pin ezberdinetara konekta ditzakegu: 3,3 V-eko pinetara edo 5 V-ko pinetara.
+Led-diodoak bi pin ezberdinetara konekta ditzakegu: 3,3 V-eko pinetara edo 5 V-ko pinetara.
 
 ## 3.3 V-ko pinetara ledak konektatzen
 ### Elementuen zerrenda:
 
-* 5 mm-ko **led diodoa**
+* 5 mm-ko **led-diodoa**
 
 * 1/4 W-etako eta 100 Ω-ko **erresistentzia**
 
@@ -21,7 +21,7 @@ Led diodoak bi pin ezberdinetara konekta ditzakegu: 3,3 V-eko pinetara edo 5 V-k
 
 ### Elementuen zerrenda:
 
-* 5 mm-ko **led diodoa**
+* 5 mm-ko **led-diodoa**
 
 * NPN BC547B **transistorea**
 
