@@ -5,7 +5,7 @@ Led-diodoak bi pin ezberdinetara konekta ditzakegu: 3,3 V-eko pinetara edo 5 V-k
 
 * 5 mm-ko **led-diodoa**
 
-* 1/4 W-etako eta 100 Ω-ko **erresistentzia**
+* 1/4 W-eko eta 100 Ω-eko **erresistentzia**
 
 * Konexiorako **kableak**: Har-har eta har-eme kableak
 
@@ -29,7 +29,7 @@ Led-diodoak bi pin ezberdinetara konekta ditzakegu: 3,3 V-eko pinetara edo 5 V-k
 
 ![c](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/blob/master/Ledak/NPN_BC547B.png)
 
-* 10 KΩ-ko eta 220 Ω-ko **erresistentziak**
+* 10 KΩ-eko eta 220 Ω-eko **erresistentziak**
 
 * Konexiorako **kableak**: Har-har eta har-eme kableak
 
