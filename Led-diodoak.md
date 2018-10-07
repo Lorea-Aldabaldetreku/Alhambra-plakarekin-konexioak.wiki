@@ -14,6 +14,8 @@ Led-diodoak bi pin ezberdinetara konekta ditzakegu: 3,3 V-eko pinetara edo 5 V-k
 
 ### Zirkuitu elektronikoa:
 
+![led3v](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/blob/master/Ledak/LED-3V-zirkuitua.png)
+
 ### Konexioen eskema:
 ![led konexioa1](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/blob/master/Ledak/LED-3V-protoboard_bb.png)
 
@@ -34,6 +36,8 @@ Led-diodoak bi pin ezberdinetara konekta ditzakegu: 3,3 V-eko pinetara edo 5 V-k
 * **Protoboard-a**
 
 ### Zirkuitu elektronikoa:
+
+![c](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/blob/master/Ledak/LED-5V-zirkuitua.png)
 
 ### Konexioen eskema:
 
