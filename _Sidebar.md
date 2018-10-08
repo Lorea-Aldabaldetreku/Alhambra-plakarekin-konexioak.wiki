@@ -2,7 +2,7 @@
 
 2. [Pultsadoreak](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/wiki/Pultsadoreak)
 
-3. [RGB ledak](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/wiki/RGB)
+3. [RGB ledak](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/wiki/RGB-leda)
 
 4. 4.DBHko praktikak egiteko eskemak
 
