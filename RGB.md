@@ -27,10 +27,6 @@ Osagai elektroniko honek 4 pin ditu:
 
 * **Protoboard-a**
 
-### Zirkuitu elektronikoa:
-
-![c](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/blob/master/Ledak/LED-5V-zirkuitua.png)
-
 ### Konexioen eskema:
 
-![ledak konexioak2](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/blob/master/RGB/rgbkatodo_bb.png)
+![d](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/blob/master/RGB/rgbkatodo_bb.png)
