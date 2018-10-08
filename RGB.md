@@ -1,5 +1,3 @@
-Osagai elektroniko honek 4 pin ditu: 
-
 ## Anodo komuneko RGB leda
 ### Elementuen zerrenda:
 
@@ -10,6 +8,10 @@ Osagai elektroniko honek 4 pin ditu:
 * Konexiorako **kableak**: Har-har eta har-eme kableak
 
 * **Protoboard-a**
+
+### Zirkuitu elektronikoa:
+
+![x](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/blob/master/RGB/RGBanodozirkuitua.png)
 
 ### Konexioen eskema:
 
@@ -26,6 +28,10 @@ Osagai elektroniko honek 4 pin ditu:
 * Konexiorako **kableak**: Har-har eta har-eme kableak
 
 * **Protoboard-a**
+
+### Zirkuitu elektronikoa:
+
+![x](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/blob/master/RGB/RGBkatodozirkuitua.png)
 
 ### Konexioen eskema:
 
