@@ -35,6 +35,10 @@ Displayaren pinout-a:
 | 11   | A segmentua     |  GP0   |
 | 12   | 1. digitua     |   D3  |
 
-Displayaren konexioak: [irudia](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/blob/master/4digitudisplay/Katodo4digdisplay_bb.png) eta [Fritzing artxiboa deskargatu](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/blob/master/4digitudisplay/Katodo4digdisplay.fzz)
+Displayaren konexioak:
+
+![f](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/blob/master/4digitudisplay/Katodo4digdisplay_bb.png)
+
+eta [Fritzing artxiboa deskargatu](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/blob/master/4digitudisplay/Katodo4digdisplay.fzz)
 
 
