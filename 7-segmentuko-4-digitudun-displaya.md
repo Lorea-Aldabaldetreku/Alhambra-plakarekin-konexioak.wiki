@@ -8,7 +8,7 @@ Zirkuitua muntatzeko beharrezkoak diren elementuak:
 
 * 1000 Ω-eko 4 erresistentzia
 
-* 330 Ω-eko 7 erresistentzia
+* 100 Ω-eko 7 erresistentzia
 
 * Protoboard plaka
 
