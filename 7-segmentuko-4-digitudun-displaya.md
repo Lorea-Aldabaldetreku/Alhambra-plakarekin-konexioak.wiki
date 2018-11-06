@@ -16,7 +16,7 @@ Zirkuitua muntatzeko beharrezkoak diren elementuak:
 
 4 digitudun displaya:
 
-![Irudia](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/blob/master/4digitudisplay/kyx-5461as-300x194_orig.jpg)
+![Irudia](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/blob/master/4digitudisplay/display4dig.png)
 
 Displayaren pinout-a:
 
