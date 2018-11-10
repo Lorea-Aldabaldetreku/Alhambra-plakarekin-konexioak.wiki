@@ -1,4 +1,4 @@
-### Katodo komuneko 7 segmentuko 1 digitudun displaya
+### 7 segmentuko 1 digitudun displaya
 
 Zirkuitua muntatzeko beharrezkoak diren elementuak:
 
