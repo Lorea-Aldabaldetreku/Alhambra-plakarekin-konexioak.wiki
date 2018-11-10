@@ -37,6 +37,6 @@ Displayaren konexioak:
 
 ![k](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/blob/master/2digitudisplay/Display2digAlhambra_bb.png)
 
- eta [Fritzing artxiboa deskargatu](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/blob/master/2digitudisplay/Display2digAlhambra_bb.png)
+ eta [Fritzing artxiboa deskargatu](https://github.com/Lorea-Aldabaldetreku/Alhambra-plakarekin-konexioak/raw/master/2digitudisplay/Display2digAlhambra.fzz)
 
 
